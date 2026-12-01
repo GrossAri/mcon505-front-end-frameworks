@@ -35,4 +35,4 @@ JSONPlaceholder is a fake test API. It accepts the POST and returns the submitte
 
 ## Live Demo
 
-Vercel URL: _add after deployment_
+Vercel URL: (https://module7-contact-form-three.vercel.app/)
