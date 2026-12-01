@@ -2,7 +2,7 @@
 
 MCON 505: Front-End Frameworks. A React + TypeScript + Vite app that fetches users from the JSONPlaceholder API and displays them as cards, deployed to Vercel.
 
-**Live app:** _VERCEL_URL_
+**Live app:** https://module6-api-app.vercel.app
 
 **API:** `GET https://jsonplaceholder.typicode.com/users`
 
@@ -43,4 +43,4 @@ src/
 
 ## Screenshots
 
-See the `screenshots/` folder: loading state, loaded user data, browser DevTools with no errors, and the successful Vercel deployment.
+See the `screenshots/` folder: loading state, loaded user data, browser DevTools with no errors, the live Vercel deployment, and the Vercel deploy-success page.
